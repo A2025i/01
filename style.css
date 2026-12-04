@@ -44,6 +44,8 @@ main{flex:1;min-width:0;display:flex;flex-direction:column}
 .pn{padding:16px;min-width:0}.pn h3{font-size:21px;margin-bottom:10px}
 .tb{display:flex;gap:8px;padding:12px;flex-wrap:wrap}.tb input{flex:1;min-width:140px}
 .tw{overflow-x:auto}
+.ro [onclick^="openForm"],.ro [onclick^="del("],.ro [onclick^="fo("]{display:none!important}
+.v3{height:320px;position:relative;cursor:grab;touch-action:none}.v3 canvas{width:100%!important;height:100%!important;display:block}.tip{position:absolute;display:none;pointer-events:none;padding:6px 10px;border-radius:10px;font-size:12px;background:var(--bg2);color:var(--tx);border:1px solid var(--gb);z-index:2}.lgd{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin-top:8px}.lgd i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px}textarea{width:100%;background:var(--inp);border:1px solid var(--gb);border-radius:11px;padding:9px;color:var(--tx);font:12px monospace}.stp{margin:8px 0 8px 18px;padding:0;font-size:13px;color:var(--tx2)}.stp li{margin:4px 0}
 .xl{border:1px solid var(--gb)}.xl th{background:linear-gradient(180deg,rgba(196,123,80,.9),rgba(169,97,58,.95));color:#fff;border:1px solid rgba(255,255,255,.35);position:static;cursor:default}.xl td{border:1px solid var(--gb)}.xl tbody tr:nth-child(even) td{background:var(--inp)}.xl td:first-child{font-weight:700;color:var(--cu);text-align:center}.xl tfoot td{background:rgba(196,123,80,.18)}
 table{border-collapse:collapse;width:100%;min-width:680px}
 th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--gb);white-space:nowrap}
